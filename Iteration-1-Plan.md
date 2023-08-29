@@ -14,13 +14,3 @@ Application displays a list of active polls and allows voting on each poll.
 The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
-
-# Retrospective Summary
-What went right?
-Following the tutorial. The web can function normally, and visitors can vote and view the results.
-
-### What went wrong?
-During the work, I frequently misspell words, causing the code to run incorrectly sometimes.
-
-### What have I learned?
-I have learned about the basic Django but not that much.
