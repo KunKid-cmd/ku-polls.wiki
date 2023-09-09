@@ -4,3 +4,4 @@ Project documentation for KU Polls web application project.
 * [Development Plan](https://github.com/KunKid-cmd/ku-polls/wiki/Development-Plan)
 * [Requirements](https://github.com/KunKid-cmd/ku-polls/wiki/Requirements)
 * [Iteration 1 Plan](https://github.com/KunKid-cmd/ku-polls/wiki/Iteration-1-Plan)
+* [Iteration 2 Plan](https://github.com/KunKid-cmd/ku-polls/wiki/Iteration-2-Plan)
