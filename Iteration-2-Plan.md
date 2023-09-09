@@ -5,4 +5,4 @@ For Iteration 2 goal is to improve work from Iteration 1 by add an end date to p
 # Milestone
 
 # Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/KunKid-cmd/projects/1/views/6).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/KunKid-cmd/projects/1/views/6).
