@@ -6,3 +6,4 @@
 5) Show an message if someone goes to a poll detail page when the poll is not available.
 6) Redirect to the polls index page if someone goes to the base URL of the web site.
 7) More security enhancements.
+8) Actions unittest to GitHub.
