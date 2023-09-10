@@ -38,14 +38,18 @@ At the start of each iteration, the project pland and project requirements are r
 | Iteration | Milestone
 |--|--|
 | 1 | Application displays a list of active polls and allows voting on each poll.
-|  | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.
+|   | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.
+| 2 | Improve navigation between pages.
+|   | Add action unittest to Github.
+|   | can see results without vote
+|   | The web appearances are improved.
 
 # Technology and Tools
-* Python programming language to implement the application.
-* Django web framework.
-* Github for source code repository, issue tracking, and automatic testing.
-* Github Wiki for project documents.
-* Github Project for backlog, task planning, and task boards iteration work management.
+* `Python` programming language to implement the application.
+* `Django` web framework.
+* `Github` for source code repository, issue tracking, and automatic testing.
+* `Github Wiki` for project documents.
+* `Github Project` for backlog, task planning, and task boards iteration work management.
 * `PyCharm` for coding.
 
 
