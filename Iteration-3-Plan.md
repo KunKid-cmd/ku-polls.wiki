@@ -12,7 +12,7 @@ For Iteration 3 goal is to make web-site more security and login, logout and sig
 1) User Authentication.
 2) Enhance Voting Mechanism.
 3) signup, login and logout.
-4) Testing.
+4) More Testing.
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/KunKid-cmd/projects/1/views/7).
