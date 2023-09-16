@@ -41,8 +41,12 @@ At the start of each iteration, the project pland and project requirements are r
 |   | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.
 | 2 | Improve navigation between pages.
 |   | Add action unittest to Github.
-|   | can see results without vote
+|   | Can see results without vote.
 |   | The web appearances are improved.
+| 3 | User Authentication.
+|   | Enhance Voting Mechanism.
+|   | Signup, login and logout.
+|   | More Testing.
 
 # Technology and Tools
 * `Python` programming language to implement the application.
