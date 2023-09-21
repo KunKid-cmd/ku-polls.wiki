@@ -1,18 +1,17 @@
 # Goal
-For Iteration 4 goal is to make web-site more security and login, logout and signup for better user experience.This includes introducing user authentication for voting, ensuring users can only vote once per poll.
+For Iteration 4 goal is to produce a good quality app that others can install and run. After Iteration 3, KU Polls has useful functionality, even though not everything in the Vision Statement has been implemented.
 
 # Features
-1) User must login before vote.
-2) User can only 1 vote per question.
-3) User can logout and redirect user to login page.
-4) User can create new user in signup page.
-5) Enhancements security.
-6) When a user submits a vote there is visual confirmation of his vote.
+1) Create data fixtures for initial users and polls data.
+2) Write installation instructions for the application.
+3) Add “How to Run” instructions that include using the virtual env.
+4) Review and cleanup all code.
+
 # Milestone
-1) User Authentication.
-2) Enhance Voting Mechanism.
-3) signup, login and logout.
-4) More Testing.
+1) A good quality app that others can install and run.
+2) Completion and release of the app's version 1.0.0.
+3) Provide detailed guidance for visitors on how to install your app directly from its GitHub repository.
+4) Cleanup all code.
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/KunKid-cmd/projects/1/views/8).
